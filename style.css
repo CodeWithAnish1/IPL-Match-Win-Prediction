@@ -1,0 +1,375 @@
+/* =====================================================
+   IPL WIN PREDICTOR - FINAL UI
+===================================================== */
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.block-container {
+    max-width: 1150px;
+    padding-top: 2rem;
+    padding-bottom: 4rem;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+h1 {
+    text-align: center;
+
+    font-size: 3.5rem !important;
+    font-weight: 900 !important;
+
+    margin-bottom: 0.2rem !important;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff 0%,
+        #67e8f9 35%,
+        #818cf8 65%,
+        #e879f9 100%
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow:
+        0 0 20px rgba(96, 165, 250, 0.35),
+        0 0 45px rgba(139, 92, 246, 0.20);
+}
+
+
+/* Subtitle */
+
+h1::after {
+    content: "Predict the winning probability of the chasing team";
+
+    display: block;
+
+    margin-top: 14px;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    color: #f1f5f9;
+
+    -webkit-text-fill-color: #f1f5f9;
+
+    text-shadow:
+        0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+
+/* =========================
+   LABELS
+========================= */
+
+label {
+    color: #f8fafc !important;
+
+    font-size: 15px !important;
+
+    font-weight: 800 !important;
+
+    text-shadow:
+        2px 2px 0 #000000,
+        0 0 8px rgba(96, 165, 250, 0.45);
+}
+
+
+/* =========================
+   SELECT BOX
+========================= */
+
+div[data-baseweb="select"] > div {
+
+    background: linear-gradient(
+        135deg,
+        rgba(15, 23, 42, 0.96),
+        rgba(30, 27, 75, 0.94)
+    ) !important;
+
+    border: 1px solid rgba(129, 140, 248, 0.55) !important;
+
+    border-radius: 12px !important;
+
+    min-height: 50px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+    transition: all 0.25s ease;
+}
+
+
+/* Select box hover */
+
+div[data-baseweb="select"] > div:hover {
+
+    border-color: #a78bfa !important;
+
+    background: linear-gradient(
+        135deg,
+        rgba(23, 37, 84, 0.98),
+        rgba(49, 46, 129, 0.96)
+    ) !important;
+
+    box-shadow:
+        0 0 0 1px rgba(167, 139, 250, 0.25),
+        0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+
+/* Selected values */
+
+div[data-baseweb="select"] span {
+
+    color: #ffffff !important;
+
+    font-size: 15px !important;
+
+    font-weight: 700 !important;
+
+    text-shadow:
+        0 1px 5px rgba(0, 0, 0, 0.6);
+}
+
+
+/* Dropdown arrow */
+
+div[data-baseweb="select"] svg {
+
+    fill: #e0e7ff !important;
+}
+
+
+/* =========================
+   NUMBER INPUTS
+========================= */
+
+div[data-baseweb="input"] {
+
+    background: linear-gradient(
+        135deg,
+        rgba(15, 23, 42, 0.96),
+        rgba(17, 24, 39, 0.96)
+    ) !important;
+
+    border: 1px solid rgba(96, 165, 250, 0.35) !important;
+
+    border-radius: 12px !important;
+
+    min-height: 50px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.05);
+
+    transition: all 0.25s ease;
+}
+
+
+/* Number input focus */
+
+div[data-baseweb="input"]:focus-within {
+
+    border-color: #60a5fa !important;
+
+    box-shadow:
+        0 0 0 2px rgba(96, 165, 250, 0.18),
+        0 0 25px rgba(96, 165, 250, 0.15);
+}
+
+
+/* Number values */
+
+input {
+
+    color: #ffffff !important;
+
+    font-size: 15px !important;
+
+    font-weight: 700 !important;
+}
+
+
+/* Plus and minus */
+
+div[data-baseweb="input"] button {
+
+    color: #c7d2fe !important;
+}
+
+
+/* =========================
+   DROPDOWN MENU
+========================= */
+
+div[role="listbox"] {
+
+    background: #0f172a !important;
+
+    border: 1px solid #6366f1 !important;
+
+    border-radius: 12px !important;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.60);
+}
+
+
+div[role="option"] {
+
+    color: #f8fafc !important;
+
+    font-weight: 600 !important;
+}
+
+
+div[role="option"]:hover {
+
+    background: #312e81 !important;
+
+    color: #ffffff !important;
+}
+
+
+/* =========================
+   PREDICT BUTTON
+========================= */
+
+.stButton {
+
+    display: flex;
+
+    justify-content: center;
+
+    margin-top: 10px;
+}
+
+
+.stButton > button {
+
+    width: 360px !important;
+
+    height: 60px !important;
+
+    margin-top: 22px;
+
+    border: none !important;
+
+    border-radius: 16px !important;
+
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #6366f1,
+        #9333ea,
+        #d946ef
+    ) !important;
+
+    color: #ffffff !important;
+
+    font-size: 18px !important;
+
+    font-weight: 800 !important;
+
+    letter-spacing: 0.2px;
+
+    box-shadow:
+        0 12px 35px rgba(99, 102, 241, 0.40);
+
+    transition: all 0.25s ease;
+}
+
+
+.stButton > button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 18px 45px rgba(168, 85, 247, 0.55);
+
+    background: linear-gradient(
+        90deg,
+        #3b82f6,
+        #7c3aed,
+        #c026d3
+    ) !important;
+}
+
+
+/* =========================
+   RESULT
+========================= */
+
+h2 {
+
+    text-align: center;
+
+    padding: 20px !important;
+
+    margin-top: 18px !important;
+
+    border-radius: 15px !important;
+
+    background: rgba(8, 15, 30, 0.94);
+
+    border: 1px solid rgba(129, 140, 248, 0.55);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.45);
+
+    color: #ffffff !important;
+
+    font-size: 22px !important;
+
+    font-weight: 800 !important;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background: transparent !important;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    visibility: hidden;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 2.4rem !important;
+    }
+
+    .stButton > button {
+        width: 100% !important;
+    }
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
